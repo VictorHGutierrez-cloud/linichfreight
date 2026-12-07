@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linic Freight — Factorial HR Business Case</title>
+  <meta name="description" content="Business case for Linic Freight: gaps, package comparison, and recommended investment for 50 employees." />
+  <style>
+    :root {
+      --brand: #e91e63;
+      --brand-dark: #880e4f;
+      --bg: #faf8f9;
+      --card: #ffffff;
+      --text: #2d1a22;
+      --muted: #5c4a52;
+      --border: rgba(45, 26, 34, 0.12);
+      --check: #1b7f4a;
+      --dim: #9a8a90;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    a { color: var(--brand-dark); }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
+    header {
+      background: linear-gradient(135deg, var(--brand-dark) 0%, var(--brand) 100%);
+      color: #fff;
+      padding: 2.5rem 1.25rem 2rem;
+    }
+    header .wrap { padding-top: 0; padding-bottom: 0; }
+    header h1 {
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+    header p { margin: 0.35rem 0; opacity: 0.92; font-size: 1.05rem; }
+    .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.25rem; }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+    }
+    section { margin-top: 2.25rem; }
+    h2 {
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin: 0 0 1rem;
+      color: var(--brand-dark);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    }
+    ul.gaps { margin: 0; padding-left: 1.2rem; }
+    ul.gaps li { margin-bottom: 0.65rem; color: var(--muted); }
+    ul.gaps li strong { color: var(--text); }
+    .compare {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      align-items: stretch;
+    }
+    @media (max-width: 900px) {
+      .compare { grid-template-columns: 1fr; }
+    }
+    .tier {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--card);
+      overflow: hidden;
+    }
+    .tier.recommended {
+      border-color: var(--brand);
+      box-shadow: 0 4px 24px rgba(233, 30, 99, 0.15);
+    }
+    .tier-head {
+      padding: 1.1rem 1.2rem;
+      border-bottom: 1px solid var(--border);
+      background: #fff;
+    }
+    .tier.recommended .tier-head { background: linear-gradient(180deg, #fff5f8 0%, #fff 100%); }
+    .tier-name { font-size: 1.15rem; font-weight: 600; margin: 0; }
+    .tier-price {
+      font-size: 1.75rem;
+      font-weight: 700;
+      margin: 0.35rem 0 0;
+      letter-spacing: -0.02em;
+    }
+    .tier-price span { font-size: 0.95rem; font-weight: 500; color: var(--muted); }
+    .rec-label {
+      display: inline-block;
+      margin-bottom: 0.4rem;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand);
+    }
+    .tier-body { padding: 1rem 1.2rem 1.25rem; flex: 1; }
+    .feat { list-style: none; margin: 0; padding: 0; font-size: 0.92rem; }
+    .feat li {
+      display: flex;
+      gap: 0.5rem;
+      align-items: flex-start;
+      margin-bottom: 0.45rem;
+      color: var(--muted);
+    }
+    .feat li.on { color: var(--text); }
+    .feat li.off { color: var(--dim); }
+    .icon { flex-shrink: 0; width: 1.1rem; font-weight: 700; }
+    .icon.yes { color: var(--check); }
+    .icon.no { color: var(--dim); }
+    .why {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border);
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <p style="opacity:0.85;font-size:0.9rem;margin:0 0 0.25rem;">Prepared for Linic Freight · December 2026</p>
+      <h1>Factorial HR — business case</h1>
+      <p>One platform for self-service HR, role-based onboarding, documents, time off (hours), performance, and recruiting — quoted for <strong>50 employees</strong>.</p>
+      <div class="badges">
+        <span class="badge">Decision target: end of this week</span>
+        <span class="badge">Go-live target: January 2027</span>
+        <span class="badge">US support · business hours</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <h2>What you asked for on the call</h2>
+      <div class="card">
+        <ul class="gaps">
+          <li><strong>No online onboarding today.</strong> You want different workflows for a truck driver vs. a manager — tasks, documents, e-signatures, and visibility when someone is off track (including IT and other stakeholders).</li>
+          <li><strong>Employees should reach HR directly</strong> — not the accountant — via policies, messaging, and ticketing.</li>
+          <li><strong>Employee profiles</strong> with history and every document they have submitted.</li>
+          <li><strong>Time off in hours</strong> — control over negative balances, sick leave with required uploads, manager approvals on mobile, and warnings when teammates are already out.</li>
+          <li><strong>No performance or merit framework yet</strong> — you want roles, competencies, reviews, and a clear basis for promotions and raises.</li>
+          <li><strong>You handle recruiting</strong> — job boards (Indeed, LinkedIn, and others), screening, offers, and handoff into onboarding.</li>
+          <li><strong>Warehouse hourly clock-in (5–10 people)</strong> — optional comparison vs. your current tool; truckers can keep their existing clock platform.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Package comparison (50 seats · monthly list price)</h2>
+      <p style="color:var(--muted);margin:-0.5rem 0 1rem;font-size:0.95rem;">A Factorial bundle is required. Prices below use published monthly rates × 50 seats (minimum 19 seats per bundle).</p>
+
+      <div class="compare">
+        <div class="tier">
+          <div class="tier-head">
+            <p class="tier-name">Core</p>
+            <p class="tier-price">$235 <span>/ month</span></p>
+            <p style="margin:0.4rem 0 0;font-size:0.85rem;color:var(--muted);">$4.70 × 50 seats</p>
+          </div>
+          <div class="tier-body">
+            <ul class="feat">
+              <li class="on"><span class="icon yes">✓</span> Handbook &amp; policies (AI answers)</li>
+              <li class="on"><span class="icon yes">✓</span> Ticketing &amp; help desk</li>
+              <li class="on"><span class="icon yes">✓</span> Documents, templates &amp; e-signature</li>
+              <li class="on"><span class="icon yes">✓</span> Communications &amp; analytics</li>
+              <li class="on"><span class="icon yes">✓</span> Onboarding / offboarding workflows</li>
+              <li class="off"><span class="icon no">—</span> Time off (hours) module</li>
+              <li class="off"><span class="icon no">—</span> Time tracking / clock-in</li>
+              <li class="off"><span class="icon no">—</span> Recruitment (ATS)</li>
+              <li class="off"><span class="icon no">—</span> Performance &amp; goals</li>
+            </ul>
+            <p class="why"><strong>Best when</strong> you only need documents, ticketing, and onboarding first — not time-off management or hiring at scale.</p>
+          </div>
+        </div>
+
+        <div class="tier recommended">
+          <div class="tier-head">
+            <span class="rec-label">Recommended</span>
+            <p class="tier-name">People Scale</p>
+            <p class="tier-price">$745 <span>/ month</span></p>
+            <p style="margin:0.4rem 0 0;font-size:0.85rem;color:var(--muted);">$14.90 × 50 · yearly contract $675/mo ($13.50/seat)</p>
+          </div>
+          <div class="tier-body">
+            <ul class="feat">
+              <li class="on"><span class="icon yes">✓</span> Everything in Core</li>
+              <li class="on"><span class="icon yes">✓</span> Time off + time tracking + shifts</li>
+              <li class="on"><span class="icon yes">✓</span> Recruitment (ATS) &amp; career page</li>
+              <li class="on"><span class="icon yes">✓</span> Performance, goals &amp; trainings</li>
+              <li class="on"><span class="icon yes">✓</span> Engagement, salary review &amp; compensation</li>
+              <li class="on"><span class="icon yes">✓</span> Projects, space &amp; trust channel (included)</li>
+            </ul>
+            <p class="why"><strong>Why we recommend this:</strong> It covers every gap from your demo — onboarding, HR tickets, hours-based time off, performance, and recruiting — in one bundle. Building the same on <em>People Essential</em> with Performance + ATS add-ons would be <strong>$900/mo</strong> (more than Scale).</p>
+          </div>
+        </div>
+
+        <div class="tier">
+          <div class="tier-head">
+            <p class="tier-name">Suite</p>
+            <p class="tier-price">$1,930 <span>/ month</span></p>
+            <p style="margin:0.4rem 0 0;font-size:0.85rem;color:var(--muted);">$38.60 × 50 seats</p>
+          </div>
+          <div class="tier-body">
+            <ul class="feat">
+              <li class="on"><span class="icon yes">✓</span> Full people stack (as Scale)</li>
+              <li class="on"><span class="icon yes">✓</span> Expenses &amp; procurement</li>
+              <li class="on"><span class="icon yes">✓</span> Finance &amp; headcount planning</li>
+              <li class="on"><span class="icon yes">✓</span> IT: MDM, SaaS visibility &amp; inventory</li>
+            </ul>
+            <p class="why"><strong>Best when</strong> you want finance spend and IT device management in the same contract. You did not ask for this on the call — about <strong>$1,185/mo</strong> above Scale for modules you can add later if needed.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:1.25rem;">
+        <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">People Essential — the middle step that still falls short</h3>
+        <p style="margin:0;color:var(--muted);font-size:0.95rem;">
+          <strong>$350/mo</strong> ($7.00 × 50): Core + time off + time tracking. Strong for HR operations and warehouse clock-in, but <strong>no recruitment and no performance</strong>. For Linic Freight’s stated priorities, adding Performance ($5.70/seat) + ATS ($5.30/seat) on top of Essential costs <strong>$18.00/seat → $900/mo</strong> — higher than People Scale at <strong>$745/mo</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Recommended investment (People Scale · 50 seats)</h2>
+      <div class="card">
+        <table style="width:100%;border-collapse:collapse;font-size:0.95rem;">
+          <tbody>
+            <tr><td style="padding:0.5rem 0;color:var(--muted);">Monthly (list)</td><td style="padding:0.5rem 0;text-align:right;font-weight:600;">$745</td></tr>
+            <tr><td style="padding:0.5rem 0;color:var(--muted);">Monthly with yearly contract (published rate, up to 10% off)</td><td style="padding:0.5rem 0;text-align:right;font-weight:600;">$675</td></tr>
+            <tr><td style="padding:0.5rem 0;color:var(--muted);">One-time implementation / onboarding</td><td style="padding:0.5rem 0;text-align:right;">Confirmed before signature (not on this page)</td></tr>
+          </tbody>
+        </table>
+        <p style="margin:1rem 0 0;font-size:0.9rem;color:var(--muted);">
+          Pricing is the ongoing rate — not a intro discount that triples next year. Multi-year agreements can lock the per-seat rate you sign. Implementation typically takes about one month; a January 2027 start is realistic after you choose a vendor this week.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Warehouse clock-in note</h2>
+      <div class="card">
+        <p style="margin:0;color:var(--muted);font-size:0.95rem;">
+          Truck drivers can stay on your current driver platform. Factorial time tracking is available for your <strong>5–10 hourly warehouse workers</strong>, but licensing is <strong>per seat on the company headcount</strong> (50 in this quote), not per clocking user. People Scale and People Essential already include time tracking for the whole company; Core would need the Time Tracking add-on ($5.70/seat → $285/mo on top of Core).
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Next steps</h2>
+      <div class="card">
+        <ul style="margin:0;padding-left:1.2rem;color:var(--muted);">
+          <li><strong>One-week sandbox</strong> — we send access by email so you and your CEO can explore before you buy (as you liked from other vendors).</li>
+          <li><strong>Support</strong> — US business hours; you are not routed to Spain-only coverage for day-to-day help.</li>
+          <li><strong>Questions or to start the sandbox</strong> — <a href="mailto:victor.gutierrez@factorial.co">victor.gutierrez@factorial.co</a> · Victor Gutierrez, Expansion Manager · US · Factorial</li>
+        </ul>
+      </div>
+    </section>
+
+    <p style="margin-top:2.5rem;font-size:0.8rem;color:var(--dim);text-align:center;">
+      Confidential commercial proposal for Linic Freight. Module names align with Factorial product packaging; final order form governs.
+    </p>
+  </main>
+</body>
+</html>
