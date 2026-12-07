@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Linic Freight — Factorial HR Business Case</title>
-  <meta name="description" content="Business case for Linic Freight: gaps, package comparison, and recommended investment for 50 employees." />
+  <meta name="description" content="Business case for Linic Freight: gaps, package comparison, Factorial One, and monthly quote for 50 employees." />
   <style>
     :root {
       --brand: #e91e63;
@@ -100,6 +100,12 @@
       letter-spacing: -0.02em;
     }
     .tier-price span { font-size: 0.95rem; font-weight: 500; color: var(--muted); }
+    .tier-split {
+      margin: 0.5rem 0 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
     .rec-label {
       display: inline-block;
       margin-bottom: 0.4rem;
@@ -123,12 +129,58 @@
     .icon { flex-shrink: 0; width: 1.1rem; font-weight: 700; }
     .icon.yes { color: var(--check); }
     .icon.no { color: var(--dim); }
+    .one-block {
+      margin-top: 0.75rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+    .one-block strong { display: block; margin-bottom: 0.35rem; color: var(--text); }
     .why {
       margin-top: 1rem;
       padding-top: 1rem;
       border-top: 1px dashed var(--border);
       font-size: 0.88rem;
       color: var(--muted);
+    }
+    .quote-wrap { overflow-x: auto; }
+    table.quote {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+      min-width: 520px;
+    }
+    table.quote th {
+      text-align: left;
+      font-weight: 600;
+      color: var(--brand-dark);
+      padding: 0.65rem 0.5rem;
+      border-bottom: 2px solid var(--border);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    table.quote th.num,
+    table.quote td.num { text-align: right; }
+    table.quote td {
+      padding: 0.55rem 0.5rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--muted);
+    }
+    table.quote td.plan { color: var(--text); font-weight: 500; }
+    table.quote tr.total td {
+      border-top: 2px solid var(--brand);
+      border-bottom: none;
+      font-weight: 700;
+      color: var(--text);
+      font-size: 1rem;
+      padding-top: 0.85rem;
+    }
+    .period-label {
+      color: var(--brand);
+      font-weight: 600;
+      font-size: 0.95rem;
+      margin: 0 0 0.75rem;
     }
   </style>
 </head>
@@ -137,7 +189,7 @@
     <div class="wrap">
       <p style="opacity:0.85;font-size:0.9rem;margin:0 0 0.25rem;">Prepared for Linic Freight · December 2026</p>
       <h1>Factorial HR — business case</h1>
-      <p>One platform for self-service HR, role-based onboarding, documents, time off (hours), performance, and recruiting — quoted for <strong>50 employees</strong>.</p>
+      <p>HR platform + <strong>Factorial One</strong> (AI) for self-service, onboarding, documents, time off in hours, performance, and recruiting — quoted for <strong>50 employees</strong>.</p>
       <div class="badges">
         <span class="badge">Decision target: end of this week</span>
         <span class="badge">Go-live target: January 2027</span>
@@ -164,18 +216,18 @@
 
     <section>
       <h2>Package comparison (50 seats · monthly list price)</h2>
-      <p style="color:var(--muted);margin:-0.5rem 0 1rem;font-size:0.95rem;">A Factorial bundle is required. Prices below use published monthly rates × 50 seats (minimum 19 seats per bundle).</p>
+      <p style="color:var(--muted);margin:-0.5rem 0 1rem;font-size:0.95rem;">A Factorial HR bundle is required. <strong>Factorial One</strong> is included on every option below with the same role mix (30 Free · 10 Basic · 5 Plus · 5 Max). Totals = HR bundle + $245/mo One.</p>
 
       <div class="compare">
         <div class="tier">
           <div class="tier-head">
             <p class="tier-name">Core</p>
-            <p class="tier-price">$235 <span>/ month</span></p>
-            <p style="margin:0.4rem 0 0;font-size:0.85rem;color:var(--muted);">$4.70 × 50 seats</p>
+            <p class="tier-price">$480 <span>/ month</span></p>
+            <p class="tier-split">$235 HR (Core) + $245 Factorial One<br />$4.70 × 50 seats</p>
           </div>
           <div class="tier-body">
             <ul class="feat">
-              <li class="on"><span class="icon yes">✓</span> Handbook &amp; policies (AI answers)</li>
+              <li class="on"><span class="icon yes">✓</span> Handbook &amp; policies</li>
               <li class="on"><span class="icon yes">✓</span> Ticketing &amp; help desk</li>
               <li class="on"><span class="icon yes">✓</span> Documents, templates &amp; e-signature</li>
               <li class="on"><span class="icon yes">✓</span> Communications &amp; analytics</li>
@@ -185,6 +237,10 @@
               <li class="off"><span class="icon no">—</span> Recruitment (ATS)</li>
               <li class="off"><span class="icon no">—</span> Performance &amp; goals</li>
             </ul>
+            <div class="one-block">
+              <strong>Factorial One (AI)</strong>
+              <span class="icon yes">✓</span> Role-based AI: policy Q&amp;A, tickets, manager reports — 30 Free · 10 Basic · 5 Plus · 5 Max
+            </div>
             <p class="why"><strong>Best when</strong> you only need documents, ticketing, and onboarding first — not time-off management or hiring at scale.</p>
           </div>
         </div>
@@ -193,8 +249,8 @@
           <div class="tier-head">
             <span class="rec-label">Recommended</span>
             <p class="tier-name">People Scale</p>
-            <p class="tier-price">$745 <span>/ month</span></p>
-            <p style="margin:0.4rem 0 0;font-size:0.85rem;color:var(--muted);">$14.90 × 50 · yearly contract $675/mo ($13.50/seat)</p>
+            <p class="tier-price">$990 <span>/ month</span></p>
+            <p class="tier-split">$745 People Scale + $245 Factorial One<br />$14.90 × 50 · yearly HR rate $13.50/seat ($675/mo bundle only)</p>
           </div>
           <div class="tier-body">
             <ul class="feat">
@@ -205,15 +261,19 @@
               <li class="on"><span class="icon yes">✓</span> Engagement, salary review &amp; compensation</li>
               <li class="on"><span class="icon yes">✓</span> Projects, space &amp; trust channel (included)</li>
             </ul>
-            <p class="why"><strong>Why we recommend this:</strong> It covers every gap from your demo — onboarding, HR tickets, hours-based time off, performance, and recruiting — in one bundle. Building the same on <em>People Essential</em> with Performance + ATS add-ons would be <strong>$900/mo</strong> (more than Scale).</p>
+            <div class="one-block">
+              <strong>Factorial One (AI)</strong>
+              <span class="icon yes">✓</span> Same mix for all 50: handbook help for staff, deeper automation for managers — 30 Free · 10 Basic · 5 Plus · 5 Max
+            </div>
+            <p class="why"><strong>Why we recommend this:</strong> It covers every gap from your demo in one HR bundle, with Factorial One included — <strong>$990/mo all-in</strong>. Piecing the same HR coverage on People Essential plus add-ons costs more (see below).</p>
           </div>
         </div>
 
         <div class="tier">
           <div class="tier-head">
             <p class="tier-name">Suite</p>
-            <p class="tier-price">$1,930 <span>/ month</span></p>
-            <p style="margin:0.4rem 0 0;font-size:0.85rem;color:var(--muted);">$38.60 × 50 seats</p>
+            <p class="tier-price">$2,175 <span>/ month</span></p>
+            <p class="tier-split">$1,930 Suite + $245 Factorial One<br />$38.60 × 50 seats</p>
           </div>
           <div class="tier-body">
             <ul class="feat">
@@ -222,31 +282,84 @@
               <li class="on"><span class="icon yes">✓</span> Finance &amp; headcount planning</li>
               <li class="on"><span class="icon yes">✓</span> IT: MDM, SaaS visibility &amp; inventory</li>
             </ul>
-            <p class="why"><strong>Best when</strong> you want finance spend and IT device management in the same contract. You did not ask for this on the call — about <strong>$1,185/mo</strong> above Scale for modules you can add later if needed.</p>
+            <div class="one-block">
+              <strong>Factorial One (AI)</strong>
+              <span class="icon yes">✓</span> Included with the same tier mix — 30 Free · 10 Basic · 5 Plus · 5 Max
+            </div>
+            <p class="why"><strong>Best when</strong> you want finance spend and IT device management in the same contract. You did not ask for this on the call — about <strong>$1,185/mo above People Scale on the HR bundle only</strong> (One is the same $245 on every column).</p>
           </div>
         </div>
       </div>
 
       <div class="card" style="margin-top:1.25rem;">
-        <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">People Essential — the middle step that still falls short</h3>
+        <h3 style="margin:0 0 0.5rem;font-size:1.05rem;">People Essential — great on time &amp; operations</h3>
         <p style="margin:0;color:var(--muted);font-size:0.95rem;">
-          <strong>$350/mo</strong> ($7.00 × 50): Core + time off + time tracking. Strong for HR operations and warehouse clock-in, but <strong>no recruitment and no performance</strong>. For Linic Freight’s stated priorities, adding Performance ($5.70/seat) + ATS ($5.30/seat) on top of Essential costs <strong>$18.00/seat → $900/mo</strong> — higher than People Scale at <strong>$745/mo</strong>.
+          <strong>$350/mo</strong> HR only ($7.00 × 50), plus <strong>$245/mo</strong> Factorial One → <strong>$595/mo</strong> with AI. That is Core + time off + time tracking — a solid fit if you want HR operations and warehouse clock-in first, and can add talent modules later.
+        </p>
+        <p style="margin:0.75rem 0 0;color:var(--muted);font-size:0.95rem;">
+          Because you also need <strong>recruiting and performance now</strong>, Essential would need Performance and ATS add-ons on top → <strong>$18.00/seat</strong> on the HR side (<strong>$900/mo</strong>), or <strong>$1,145/mo</strong> with the same One mix. People Scale + One stays at <strong>$990/mo</strong> with everything in one bundle.
         </p>
       </div>
     </section>
 
     <section>
-      <h2>Recommended investment (People Scale · 50 seats)</h2>
+      <h2>Monthly payment (your quote)</h2>
       <div class="card">
-        <table style="width:100%;border-collapse:collapse;font-size:0.95rem;">
-          <tbody>
-            <tr><td style="padding:0.5rem 0;color:var(--muted);">Monthly (list)</td><td style="padding:0.5rem 0;text-align:right;font-weight:600;">$745</td></tr>
-            <tr><td style="padding:0.5rem 0;color:var(--muted);">Monthly with yearly contract (published rate, up to 10% off)</td><td style="padding:0.5rem 0;text-align:right;font-weight:600;">$675</td></tr>
-            <tr><td style="padding:0.5rem 0;color:var(--muted);">One-time implementation / onboarding</td><td style="padding:0.5rem 0;text-align:right;">Confirmed before signature (not on this page)</td></tr>
-          </tbody>
-        </table>
+        <p class="period-label">Period 1 · Monthly payment</p>
+        <p style="margin:0 0 1rem;font-size:0.88rem;color:var(--muted);">Contract dates on your order form · taxes excluded · annual plans may discount the HR bundle per standard terms</p>
+        <div class="quote-wrap">
+          <table class="quote">
+            <thead>
+              <tr>
+                <th>Factorial plan</th>
+                <th class="num">Qty</th>
+                <th class="num">Price / employee</th>
+                <th class="num">Monthly price</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="plan">Factorial People Scale</td>
+                <td class="num">50</td>
+                <td class="num">$14.90</td>
+                <td class="num">$745</td>
+              </tr>
+              <tr>
+                <td class="plan">One Basic</td>
+                <td class="num">10</td>
+                <td class="num">$2.00</td>
+                <td class="num">$20</td>
+              </tr>
+              <tr>
+                <td class="plan">One Free</td>
+                <td class="num">30</td>
+                <td class="num">$0</td>
+                <td class="num">$0</td>
+              </tr>
+              <tr>
+                <td class="plan">One Plus</td>
+                <td class="num">5</td>
+                <td class="num">$10.00</td>
+                <td class="num">$50</td>
+              </tr>
+              <tr>
+                <td class="plan">One Max</td>
+                <td class="num">5</td>
+                <td class="num">$35.00</td>
+                <td class="num">$175</td>
+              </tr>
+              <tr class="total">
+                <td class="plan" colspan="3">Total monthly price</td>
+                <td class="num">$990</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <p style="margin:1rem 0 0;font-size:0.9rem;color:var(--muted);">
-          Pricing is the ongoing rate — not a intro discount that triples next year. Multi-year agreements can lock the per-seat rate you sign. Implementation typically takes about one month; a January 2027 start is realistic after you choose a vendor this week.
+          <strong>Who gets which One tier:</strong> Most employees use One Free or Basic for handbook questions and tickets. Managers and leaders on One Max get deeper reporting and automation (as in your demo). One Plus sits in the middle for power users.
+        </p>
+        <p style="margin:0.75rem 0 0;font-size:0.9rem;color:var(--muted);">
+          Pricing is the ongoing rate — not an intro discount that jumps later. Multi-year agreements can lock rates. One-time implementation is confirmed before signature. A January 2027 start remains realistic after you choose a vendor this week.
         </p>
       </div>
     </section>
@@ -255,7 +368,7 @@
       <h2>Warehouse clock-in note</h2>
       <div class="card">
         <p style="margin:0;color:var(--muted);font-size:0.95rem;">
-          Truck drivers can stay on your current driver platform. Factorial time tracking is available for your <strong>5–10 hourly warehouse workers</strong>, but licensing is <strong>per seat on the company headcount</strong> (50 in this quote), not per clocking user. People Scale and People Essential already include time tracking for the whole company; Core would need the Time Tracking add-on ($5.70/seat → $285/mo on top of Core).
+          Truck drivers can stay on your current driver platform. Factorial time tracking is available for your <strong>5–10 hourly warehouse workers</strong>, but licensing is <strong>per seat on the company headcount</strong> (50 in this quote), not per clocking user. People Scale and People Essential already include time tracking for the whole company; Core would need the Time Tracking add-on ($5.70/seat → $285/mo on top of Core HR).
         </p>
       </div>
     </section>
